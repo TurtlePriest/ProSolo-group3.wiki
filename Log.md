@@ -6,3 +6,6 @@
 * [[Review session]]
 * [[Week 5 - Monday]]
 * [[Week 5 - Thursday]]
+* [[Week 7 - Monday]]
+* [[Week 7 - Tuesday]]
+* [[Week 7 - Wednesday]]
