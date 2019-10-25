@@ -10,3 +10,4 @@
 * [[Week 7 - Tuesday]]
 * [[Week 7 - Wednesday]]
 * [[Week 7 - Thursday]]
+* [[Week 7 - Friday]]
